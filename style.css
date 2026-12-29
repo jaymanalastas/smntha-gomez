@@ -1,0 +1,99 @@
+:root {
+  --blush: #ede2e0;   /* sampled from the hero photo's backdrop */
+  --bone: #f0efeb;    /* TALÉA */
+  --char: #2d2d2d;    /* TALÉA */
+  --serif: "Bodoni Moda", "Bodoni 72", Didot, serif;
+  --sans: "Jost", "Futura", "Century Gothic", sans-serif;
+  --gut: max(5vw, 20px);
+}
+* { box-sizing: border-box; min-width: 0; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--bone); color: var(--char); font: 400 17px/1.6 var(--sans); overflow-x: clip; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; text-underline-offset: .3em; text-decoration-thickness: 1px; }
+:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+h1, h2, p, figure { margin: 0; }
+h1, h2 { font-family: var(--serif); font-weight: 400; line-height: 1.02; letter-spacing: -.02em; text-wrap: balance; }
+h2 { font-size: clamp(40px, 5.6vw, 84px); }
+.skip { position: absolute; left: -999px; }
+.skip:focus { left: 16px; top: 16px; z-index: 9; background: var(--bone); padding: 8px 14px; }
+
+/* Hero: the photo's own backdrop carries on across the page */
+.hero { position: relative; min-height: min(100svh, 1000px); background: var(--blush); display: grid; grid-template-columns: auto minmax(0, 1fr); overflow: hidden; }
+.hero > img { height: min(100svh, 1000px); width: auto; max-width: 56vw; object-fit: cover; object-position: 40% 0; -webkit-mask-image: linear-gradient(90deg, #000 92%, transparent); mask-image: linear-gradient(90deg, #000 92%, transparent); }
+.hero div { align-self: end; padding: 0 var(--gut) clamp(40px, 9vh, 96px) 0; }
+.hero h1 { font-size: clamp(60px, 10.4vw, 172px); line-height: .92; margin-left: -.35em; position: relative; }
+.hero h1 span { display: block; }
+.hero h1 span + span { margin-left: .55em; }
+.hero p { max-width: 30ch; margin: clamp(24px, 4vh, 44px) 0 0 clamp(0px, 2.2vw, 40px); font-size: clamp(18px, 1.5vw, 22px); line-height: 1.45; }
+.hero .credit { font-size: 15px; margin-top: 14px; opacity: .8; }
+nav { position: absolute; z-index: 2; top: 0; right: 0; padding: 22px var(--gut); display: flex; gap: clamp(18px, 2.6vw, 40px); }
+nav a { text-decoration: none; padding: 10px 0; }
+nav a:hover { text-decoration: underline; }
+
+section { padding: clamp(72px, 10vw, 150px) var(--gut); }
+section > * { max-width: 1400px; margin-inline: auto; }
+.head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 16px 48px; margin-bottom: clamp(32px, 4.5vw, 64px); }
+.head p { max-width: 38ch; }
+
+/* Each figure grows by its aspect ratio, so every row lines up top and bottom */
+.row { display: flex; gap: clamp(10px, 1.6vw, 24px); margin-bottom: clamp(28px, 3.4vw, 52px); }
+.row:last-child { margin-bottom: 0; }
+.row figure { flex: var(--r) 1 0; }
+figure button { display: block; width: 100%; padding: 0; border: 0; background: none; cursor: zoom-in; overflow: hidden; }
+figure img { width: 100%; transition: transform 1.1s cubic-bezier(.2, .7, .2, 1); }
+figure button:hover img { transform: scale(1.025); }
+figcaption { padding-top: 12px; font-size: 15px; line-height: 1.45; }
+figcaption span { display: block; opacity: .74; overflow-wrap: anywhere; }
+
+.paint { background: #ddd3bd; }
+.paint .row { align-items: start; }
+.paint .text { flex: .95 1 0; align-self: center; padding-right: 2vw; }
+.paint .text p { margin-top: 24px; max-width: 32ch; }
+
+/* Dusk: sunset sinks into the TALÉA charcoal */
+.dusk { padding: 0; position: relative; background: var(--char); }
+.dusk img { max-width: none; width: 100%; height: min(100vh, 66vw); object-fit: cover; object-position: 50% 100%; }
+.dusk::after { content: ""; position: absolute; inset: 55% 0 0; background: linear-gradient(transparent, var(--char)); }
+.night { background: var(--char); color: var(--bone); padding-top: clamp(28px, 4vw, 60px); }
+
+.talea { text-align: center; padding-inline: 0; }
+.talea > svg { display: block; width: 100%; max-width: none; height: auto; max-height: 86vh; }
+.talea h2 { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.talea .say { font: 400 clamp(24px, 2.4vw, 34px)/1.3 var(--serif); margin-top: clamp(24px, 4vw, 56px); }
+.talea .about { max-width: 46ch; margin-top: 18px; padding-inline: 20px; }
+.talea .about + p { margin-top: 24px; }
+
+footer { background: var(--char); color: var(--bone); padding: clamp(64px, 8vw, 120px) var(--gut) 36px; }
+footer > div { max-width: 1400px; margin: auto; display: flex; flex-wrap: wrap; gap: 40px 9vw; align-items: end; justify-content: space-between; }
+footer dl { margin: 0; display: flex; flex-wrap: wrap; gap: 24px 56px; }
+footer dt { opacity: .72; font-size: 15px; }
+footer dd { margin: 0; }
+footer dd a { display: inline-block; padding: 8px 0; }
+footer small { display: block; max-width: 1400px; margin: clamp(56px, 7vw, 100px) auto 0; font-size: 14px; opacity: .72; }
+
+dialog { width: 100vw; height: 100dvh; max-width: none; max-height: none; border: 0; padding: 0; background: var(--char); color: var(--bone); }
+dialog[open] { display: grid; grid-template-rows: minmax(0, 1fr) auto; }
+dialog img { width: 100%; height: 100%; object-fit: contain; padding: 20px 20px 0; }
+dialog div { display: flex; align-items: center; gap: 8px 24px; padding: 12px 20px; }
+dialog p { flex: 1; font-size: 15px; line-height: 1.4; }
+dialog button { font: inherit; color: inherit; background: none; border: 0; min-height: 44px; padding: 0 6px; cursor: pointer; }
+dialog button:hover { text-decoration: underline; text-underline-offset: .3em; }
+
+@media (max-width: 720px) {
+  .hero { display: block; min-height: 0; padding-top: 52px; }
+  .hero > img { width: 100%; max-width: none; height: auto; -webkit-mask-image: linear-gradient(#000 74%, transparent); mask-image: linear-gradient(#000 74%, transparent); }
+  .hero div { padding: 0 var(--gut) 56px; margin-top: -21vw; position: relative; }
+  .hero h1 { font-size: 21vw; margin-left: -.03em; }
+  .hero h1 span + span { margin-left: .3em; }
+  .hero p { margin-left: 0; }
+  nav { left: 0; justify-content: space-between; padding-block: 8px; }
+  .row.three { flex-wrap: wrap; row-gap: 28px; }
+  .row.three > :first-child { flex: 1 0 100%; }
+  .paint .text { padding: 0 0 12px; }
+  dialog p { font-size: 14px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  figure img { transition: none; }
+}
