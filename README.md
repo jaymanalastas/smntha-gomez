@@ -18,4 +18,5 @@ Plain HTML, CSS and JavaScript. No build step and nothing to install.
 - Confirm permission from Samantha and each photographer.
 - Replace the redrawn TALÉA logo with the official file.
 - Confirm representation details and add a booking email.
+- Remove the `robots` noindex tag in `index.html` so search engines can find the site.
 - Make the `og:image` link absolute once there is a domain.
