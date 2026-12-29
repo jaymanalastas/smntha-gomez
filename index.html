@@ -14,18 +14,24 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400&family=Jost:wght@400&display=swap">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
   <a class="skip" href="#work">Skip to work</a>
 
-  <header class="hero">
+  <div class="bar" id="bar">
+    <a class="logo" href="#top" aria-label="TALÉA, back to top"><svg viewBox="212 -70 1647 480" fill="currentColor" aria-hidden="true"><path d="M222 119H449V148H351V400H321V148H222ZM516 400 648 115H663L795 400H763L738 345H573L549 400ZM655 167 585 318H725ZM917 119H946V372H1119V400H917ZM1254 119H1461V148H1283V243H1434V270H1283V372H1465V400H1254ZM1570 400 1702 115H1717L1849 400H1817L1792 345H1627L1603 400ZM1709 167 1639 318H1779Z" fill-rule="evenodd"/><path transform="translate(1358 12) scale(.326)" d="M0-211C4-120 14-66 48-40S140-3 215-1.2L322-.8V.8L215 1.2C140 3 82 14 48 40S4 120 0 211C-4 120-14 66-48 40S-140 3-215 1.2L-322 .8V-.8L-215-1.2C-140-3-82-14-48-40S-4-120 0-211Z"/></svg></a>
     <nav aria-label="Main">
       <a href="#work">Work</a>
+      <a href="#daylight">Daylight</a>
       <a href="#paint">Paint</a>
+      <a href="#night">After dark</a>
       <a href="#talea">TALÉA</a>
-      <a href="#contact">Contact</a>
     </nav>
+    <a class="contact" href="#contact">Contact</a>
+  </div>
+
+  <header class="hero" id="top">
     <img src="images/portrait-profile.webp" width="1440" height="1798" fetchpriority="high" alt="Samantha in three-quarter profile, bare shoulders, dark hair tied low, against a pale blush backdrop">
     <div>
       <h1><span>Samantha</span> <span>Gomez</span></h1>
@@ -36,7 +42,7 @@
 
   <main>
     <section id="work">
-      <div class="head"><h2>Selected work</h2><p>Beauty, fashion and campaign.</p></div>
+      <div class="chapter"><h2>Between the lines</h2><p>Selected beauty, fashion and campaign work</p></div>
       <div class="row three">
         <figure style="--r:0.829">
           <button type="button" aria-label="Enlarge photo: Beauty"><img src="images/beauty-waves.webp" srcset="images/beauty-waves-720.webp 720w, images/beauty-waves.webp 1440w" sizes="(max-width: 720px) 90vw, 45vw" width="1440" height="1736" loading="lazy" alt="Beauty portrait with long loose waves, one hand resting at the collarbone"></button>
@@ -65,14 +71,23 @@
           <figcaption>Accompany, 2018</figcaption>
         </figure>
       </div>
+      <div class="agencies">
+        <h3>Agencies she has worked with</h3>
+        <ul>
+          <li>Cal Carrie’s <span>Philippines</span></li>
+          <li>Andrews Models <span>Malaysia</span></li>
+          <li>MAJOR Model Management <span>New York</span></li>
+          <li>MAJOR Model Management <span>Paris</span></li>
+        </ul>
+      </div>
     </section>
 
-    <section id="daylight" style="background:#fff">
-      <div class="head"><h2>In daylight</h2><p>Window sun, bare skin, salt water and long walks. Mostly from her own camera roll.</p></div>
+    <section id="daylight">
+      <div class="chapter"><h2>Morning sunshine</h2><p>Window sun, salt water and long walks</p></div>
       <div class="row">
         <figure style="--r:0.800">
-          <button type="button" aria-label="Enlarge photo: Morning sunshine"><img src="images/morning-curtain.webp" srcset="images/morning-curtain-720.webp 720w, images/morning-curtain.webp 1440w" sizes="(max-width: 720px) 90vw, 45vw" width="1440" height="1800" loading="lazy" alt="Eyes closed behind a white curtain, morning sun across the face"></button>
-          <figcaption>Morning sunshine</figcaption>
+          <button type="button" aria-label="Enlarge photo: Behind the curtain"><img src="images/morning-curtain.webp" srcset="images/morning-curtain-720.webp 720w, images/morning-curtain.webp 1440w" sizes="(max-width: 720px) 90vw, 45vw" width="1440" height="1800" loading="lazy" alt="Eyes closed behind a white curtain, morning sun across the face"></button>
+          <figcaption>Behind the curtain</figcaption>
         </figure>
         <figure style="--r:1.411">
           <button type="button" aria-label="Enlarge photo: The bright side"><img src="images/bright-side.webp" srcset="images/bright-side-720.webp 720w, images/bright-side.webp 876w" sizes="(max-width: 720px) 90vw, 45vw" width="876" height="621" loading="lazy" alt="Resting on folded arms, a bar of sunlight across one eye and shoulder"></button>
@@ -89,8 +104,8 @@
           <figcaption>New York</figcaption>
         </figure>
         <figure style="--r:0.800">
-          <button type="button" aria-label="Enlarge photo: Between the lines"><img src="images/grey-coat.webp" srcset="images/grey-coat-720.webp 720w, images/grey-coat.webp 1080w" sizes="(max-width: 720px) 90vw, 45vw" width="1080" height="1350" loading="lazy" alt="In an oversized grey checked coat in front of tall grid windows"></button>
-          <figcaption>Between the lines</figcaption>
+          <button type="button" aria-label="Enlarge photo: Grey coat"><img src="images/grey-coat.webp" srcset="images/grey-coat-720.webp 720w, images/grey-coat.webp 1080w" sizes="(max-width: 720px) 90vw, 45vw" width="1080" height="1350" loading="lazy" alt="In an oversized grey checked coat in front of tall grid windows"></button>
+          <figcaption>Grey coat</figcaption>
         </figure>
       </div>
       <div class="row">
@@ -106,8 +121,8 @@
     </section>
 
     <section id="paint" class="paint">
-      <div class="row three">
-        <div class="text"><h2>Paint</h2><p>Off set, Samantha paints. In 2026 she turned a wall at Rural Bar &amp; Cafe into a mural of leaves and red blooms.</p></div>
+      <div class="chapter"><h2>Can’t wait to finish this</h2><p>Off set, Samantha paints. In 2026 she turned a wall at Rural Bar &amp; Cafe into a mural of leaves and red blooms.</p></div>
+      <div class="row">
         <figure style="--r:0.799">
           <button type="button" aria-label="Enlarge photo: Mural in progress"><img src="images/rural-mural.webp" srcset="images/rural-mural-720.webp 720w, images/rural-mural.webp 1440w" sizes="(max-width: 720px) 90vw, 45vw" width="1440" height="1802" loading="lazy" alt="Samantha seen from behind on bamboo scaffolding, painting leaves and red flowers on a wall"></button>
           <figcaption>Mural in progress<span><a href="https://www.instagram.com/smnthagomez/">@smnthagomez</a> at Rural Bar &amp; Cafe</span></figcaption>
@@ -124,7 +139,7 @@
     </section>
 
     <section id="night" class="night">
-      <div class="head"><h2>After dark</h2></div>
+      <div class="chapter"><h2>Best left unfiltered</h2><p>After dark</p></div>
       <div class="row three">
         <figure style="--r:0.800">
           <button type="button" aria-label="Enlarge photo: Subway"><img src="images/subway.webp" srcset="images/subway-720.webp 720w, images/subway.webp 1080w" sizes="(max-width: 720px) 90vw, 45vw" width="1080" height="1350" loading="lazy" alt="High-contrast black-and-white portrait on a subway platform"></button>
@@ -167,7 +182,7 @@
     <div>
       <h2>Contact</h2>
       <dl>
-        <div><dt>Modeling</dt><dd><a href="https://www.instagram.com/majormodelsny/">Major Models New York</a></dd></div>
+        <div><dt>Modeling</dt><dd><a href="https://www.instagram.com/majormodelsny/">MAJOR Model Management New York</a></dd></div>
         <div><dt>Samantha</dt><dd><a href="https://www.instagram.com/smnthagomez/">@smnthagomez</a></dd></div>
         <div><dt>TALÉA</dt><dd><a href="https://www.instagram.com/taleastudio.ph/">@taleastudio.ph</a></dd></div>
       </dl>
@@ -179,6 +194,6 @@
     <img alt="">
     <div><p></p><button id="prev" type="button">Previous</button><button id="next" type="button">Next</button><button id="close" type="button">Close</button></div>
   </dialog>
-  <script src="main.js"></script>
+  <script src="main.js?v=2"></script>
 </body>
 </html>
